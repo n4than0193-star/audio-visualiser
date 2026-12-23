@@ -1,0 +1,12 @@
+# Nathan's Audio Festi-Visualiser^tm
+
+A simple, single-file HTML5 audio visualiser built with the Web Audio API and HTML5 Canvas. It turns audio files into a Chriostmas-themed frequency display with candy-cane bars, green bars, and falling snow.
+
+![Nathan's Audio Festi-Visualiser Screenshot](screenshot.png)
+
+## Features
+
+- Real-time frequency analysis using the Web Audio API
+- Holiday theme with candy-cane stripes, green bars, and falling snow
+- Pre-loaded default track (`new_song.wav`) with support for custom audio uploads
+- Single HTML file with zero external dependencies
